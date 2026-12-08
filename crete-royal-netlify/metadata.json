@@ -1,0 +1,6 @@
+{
+  "name": "CRÊTE ROYAL",
+  "description": "Boutique en ligne officielle CRÊTE ROYAL — Poulets fermiers de chair, Goliath, pondeuses et plateaux d'œufs frais au Bénin. La qualité au service de votre alimentation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
